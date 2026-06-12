@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Business Consulting Agency - Strategic Growth Solutions">
+    <meta name="keywords" content="consulting, business growth, strategy, marketing">
+    <title>Quantum Consulting - Premium Business Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Quantum</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#pages" class="nav-link">Pages</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button class="cta-btn nav-cta" id="getQuoteBtn">Get A Quote</button>
+                <button class="auth-btn login-btn-nav" id="loginBtnNav">Login</button>
+                <button class="auth-btn signup-btn-nav" id="signupBtnNav">Sign Up</button>
+                <div class="user-profile" id="userProfile" style="display: none;">
+                    <span class="user-name" id="userName"></span>
+                    <button class="logout-btn" id="logoutBtn">Logout</button>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="background-elements">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Great Business Of <span class="highlight">Growth</span> Team
+                </h1>
+                <p class="hero-description">
+                    We empower businesses to reach new heights through strategic consulting, innovative solutions, and dedicated partnerships. Transform your vision into reality with our expert team.
+                </p>
+
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span>Expert Strategy</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span>Proven Results</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <button class="cta-btn primary">Get Solution</button>
+                    <button class="cta-btn secondary">
+                        <span class="play-icon">▶</span> Watch Demo
+                    </button>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">in</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Twitter">𝕏</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Facebook">f</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">📷</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="circular-border"></div>
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop" alt="Professional Business Team" class="team-image">
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="services-header">
+            <h2 class="section-title">We Leadership This <span class="highlight">Service</span></h2>
+            <p class="section-description">Comprehensive solutions tailored to your business needs</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Service Card 1 -->
+            <div class="service-card glass-card">
+                <div class="service-icon">📈</div>
+                <h3 class="service-title">Business Growth</h3>
+                <p class="service-description">Accelerate your business expansion with strategic planning and market-driven insights. We help you scale efficiently.</p>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Business Growth">
+                </div>
+                <button class="service-btn">Learn More →</button>
+            </div>
+
+            <!-- Service Card 2 -->
+            <div class="service-card glass-card">
+                <div class="service-icon">🔐</div>
+                <h3 class="service-title">Analysis of Security</h3>
+                <p class="service-description">Comprehensive security audits and risk assessments. Protect your assets with our expert analysis and recommendations.</p>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Security Analysis">
+                </div>
+                <button class="service-btn">Learn More →</button>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div class="service-card glass-card">
+                <div class="service-icon">🎯</div>
+                <h3 class="service-title">Marketing Solution</h3>
+                <p class="service-description">Elevate your brand with cutting-edge marketing strategies. From digital campaigns to brand positioning, we deliver results.</p>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Marketing Solution">
+                </div>
+                <button class="service-btn">Learn More →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="stats-container">
+            <div class="stat-box glass-card">
+                <div class="stat-icon">✨</div>
+                <div class="stat-counter" data-target="426">0</div>
+                <span class="stat-label">K+ Completed Projects</span>
+            </div>
+            <div class="stat-box glass-card">
+                <div class="stat-icon">😊</div>
+                <div class="stat-counter" data-target="1425">0</div>
+                <span class="stat-label">+ Happy Clients</span>
+            </div>
+            <div class="stat-box glass-card">
+                <div class="stat-icon">🤝</div>
+                <div class="stat-counter" data-target="750">0</div>
+                <span class="stat-label">+ Business Partners</span>
+            </div>
+            <div class="stat-box glass-card">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-counter" data-target="884">0</div>
+                <span class="stat-label">K+ Awards Won</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-images">
+                <div class="image-collage">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=300&fit=crop" alt="Team 1" class="collage-img img-1">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=300&fit=crop" alt="Team 2" class="collage-img img-2">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=300&fit=crop" alt="Team 3" class="collage-img img-3">
+                </div>
+                <div class="achievement-badge glass-card">
+                    <span class="badge-icon">🎖️</span>
+                    <div class="badge-text">
+                        <div class="badge-number">1283K+</div>
+                        <div class="badge-label">Complete Project</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h2 class="section-title">We Can Clients with the <span class="highlight">About Solution</span></h2>
+                <p class="about-description">
+                    Our team of expert consultants brings decades of combined experience across industries. We're committed to delivering exceptional results and building lasting partnerships.
+                </p>
+
+                <div class="features-list">
+                    <div class="feature-card">
+                        <span class="feature-num">01</span>
+                        <h4>Business Consultation</h4>
+                        <p>Strategic guidance tailored to your specific business challenges and opportunities</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-num">02</span>
+                        <h4>Project Management</h4>
+                        <p>End-to-end management ensuring timely delivery and optimal resource allocation</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-num">03</span>
+                        <h4>Market Research</h4>
+                        <p>Deep market insights and competitive analysis to inform your strategy</p>
+                    </div>
+                </div>
+
+                <button class="cta-btn primary">About More →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="faq-container">
+            <h2 class="section-title">We Fast Frequently Asked The <span class="highlight">Questions Now</span></h2>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Project Horizon Development</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Project Horizon Development encompasses our comprehensive approach to scaling businesses in the digital era. We combine strategic planning, technological innovation, and market expertise to deliver measurable growth for our clients.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>What is your professional passion?</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Our passion lies in transforming businesses and helping organizations achieve their full potential. We're driven by the desire to create lasting impact through strategic consulting, innovative solutions, and authentic partnerships with our clients.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Project Management</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Our project management methodology combines agile principles with traditional best practices. We ensure clear communication, milestone tracking, risk management, and timely delivery of all projects while maintaining the highest quality standards.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Business Strategy</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>We develop customized business strategies based on comprehensive market analysis, competitive positioning, and your unique business objectives. Our strategies are actionable, measurable, and designed to drive sustainable growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Welcome Back</h2>
+            <p class="modal-subtitle">Login to your account</p>
+            
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address *</label>
+                    <input type="email" id="loginEmail" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password *</label>
+                    <div class="password-input-group">
+                        <input type="password" id="loginPassword" name="password" required>
+                        <button type="button" class="toggle-password" onclick="togglePassword('loginPassword')">👁️</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="cta-btn primary" style="width: 100%;">Login</button>
+            </form>
+
+            <div class="form-divider">
+                <span>or</span>
+            </div>
+
+            <p class="form-switch">
+                Don't have an account? 
+                <button type="button" class="link-btn" onclick="switchToSignup()">Sign Up</button>
+            </p>
+
+            <div class="form-footer">
+                <a href="#" class="forgot-link">Forgot password?</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Create Account</h2>
+            <p class="modal-subtitle">Join us to get started</p>
+            
+            <form id="signupForm" class="auth-form">
+                <div class="form-group">
+                    <label for="signupName">Full Name *</label>
+                    <input type="text" id="signupName" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupEmail">Email Address *</label>
+                    <input type="email" id="signupEmail" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupPassword">Password *</label>
+                    <div class="password-input-group">
+                        <input type="password" id="signupPassword" name="password" required>
+                        <button type="button" class="toggle-password" onclick="togglePassword('signupPassword')">👁️</button>
+                    </div>
+                    <small class="password-hint">Min 6 characters, 1 uppercase, 1 number</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupConfirm">Confirm Password *</label>
+                    <div class="password-input-group">
+                        <input type="password" id="signupConfirm" name="confirm" required>
+                        <button type="button" class="toggle-password" onclick="togglePassword('signupConfirm')">👁️</button>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="agreeTerms" name="agree" required>
+                    <label for="agreeTerms">I agree to the Terms & Conditions</label>
+                </div>
+
+                <button type="submit" class="cta-btn primary" style="width: 100%;">Create Account</button>
+            </form>
+
+            <div class="form-divider">
+                <span>or</span>
+            </div>
+
+            <p class="form-switch">
+                Already have an account? 
+                <button type="button" class="link-btn" onclick="switchToLogin()">Login</button>
+            </p>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Get A Quote</h2>
+            <p class="modal-subtitle">Let's discuss your business goals</p>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company Name *</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service Interest *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="business-growth">Business Growth</option>
+                        <option value="security">Security Analysis</option>
+                        <option value="marketing">Marketing Solution</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="cta-btn primary">Send Message</button>
+                <p class="form-note">We'll respond within 24 hours</p>
+            </form>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <div class="success-icon">✓</div>
+                <h3>Thank You!</h3>
+                <p>Your message has been sent successfully. We'll contact you soon.</p>
+                <button class="cta-btn primary" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-video-content">
+            <button class="modal-close">&times;</button>
+            <div class="video-container">
+                <iframe width="100%" height="600" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service Detail Modal -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div id="serviceDetail"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quantum Consulting</h4>
+                <p>Your partner in strategic business transformation</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: hello@quantum.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Quantum Consulting. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
